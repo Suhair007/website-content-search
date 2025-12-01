@@ -1,0 +1,56 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Wheels / pip
+pip-wheel-metadata/
+
+# Model / cache directories
+models/
+.cache/
+huggingface/
+transformers_cache/
+torch_cache/
+datasets/
+
+# Pinecone local state
+pinecone_state/
+
+# Logs
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tests
+.pytest_cache/
+
+# Misc
+*.sqlite3
+*.db
